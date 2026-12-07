@@ -1,2 +1,1 @@
-Hello, I am Marine
-I am learning Git branching
+# Hello, I am Marine
